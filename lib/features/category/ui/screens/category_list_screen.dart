@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:shopnow/features/common/ui/controllers/main_bottom_nav_controller.dart';
-import 'package:shopnow/features/common/widgets/category_item_widget.dart';
+import 'package:shopnow/features/common/ui/widgets/category_item_widget.dart';
 
 class CategoryListScreen extends StatelessWidget {
   const CategoryListScreen({super.key});

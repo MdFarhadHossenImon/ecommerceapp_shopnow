@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:shopnow/features/common/widgets/product_item_widget.dart';
+import 'package:shopnow/features/common/ui/widgets/product_item_widget.dart';
 
 class ProductListScreen extends StatefulWidget {
   static const String name = '/product/product-list-by-category';
