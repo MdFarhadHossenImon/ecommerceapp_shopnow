@@ -1,38 +1,73 @@
 import 'package:flutter/material.dart';
-import 'package:get/get.dart';
+import 'package:shopnow/features/product/ui/screens/create_review_screen.dart';
 import 'package:shopnow/app/app.colors.dart';
-import 'package:shopnow/features/common/ui/controllers/main_bottom_nav_controller.dart';
 
 class ReviewsScreen extends StatefulWidget {
   const ReviewsScreen({super.key});
 
   @override
-  State<ReviewsScreen> createState() => _reviewScreen();
+  State<ReviewsScreen> createState() => _ReviewsScreenState();
 }
 
-class _reviewScreen extends State<ReviewsScreen> {
-
+class _ReviewsScreenState extends State<ReviewsScreen> {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
-    return PopScope(
-      canPop: false,
-      onPopInvokedWithResult: (_, __) {
-        _onPop();
-      },
-      child: Scaffold(
-        appBar: AppBar(
-          title: const Text('Reviews'),
-          leading: IconButton(
-            icon: const Icon(Icons.arrow_back_ios),
-            onPressed: _onPop,
+
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Reviews'),
+        centerTitle: true,
+      ),
+      body: Column(
+        children: [
+          Expanded(
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 16.0),
+              child: ListView.builder(
+                itemCount: 4, // Replace with dynamic count if needed
+                itemBuilder: (context, index) {
+                  return const Padding(
+                    padding: EdgeInsets.only(bottom: 16.0),
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        CircleAvatar(
+                          radius: 24,
+                          child: Icon(Icons.person),
+                        ),
+                        SizedBox(width: 16),
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                'Rabbi Hasan',
+                                style: TextStyle(
+                                  fontSize: 16,
+                                  fontWeight: FontWeight.bold,
+                                ),
+                              ),
+                              SizedBox(height: 4),
+                              Text(
+                                'Reference site about Lorem Ipsum, giving information on its origins, as well as a random generator.',
+                                style: TextStyle(
+                                  fontSize: 14,
+                                  color: Colors.grey,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ],
+                    ),
+                  );
+                },
+              ),
+            ),
           ),
-        ),
-        body: Column(
-          children: [
-            _buildPriceAndCheckoutSection(textTheme),
-          ]
-        ),
+          _buildPriceAndCheckoutSection(textTheme),
+        ],
       ),
     );
   }
@@ -45,24 +80,35 @@ class _reviewScreen extends State<ReviewsScreen> {
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
           Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('Reviews (1000)', style: textTheme.titleSmall)
-              ,
-
+              Text('Total Reviews', style: textTheme.titleSmall),
+              const Text(
+                '1000',
+                style: TextStyle(
+                  color: AppColors.themeColor,
+                  fontWeight: FontWeight.w600,
+                  fontSize: 18,
+                ),
+              ),
             ],
           ),
           SizedBox(
-            width: 50,
+            width: 120,
             child: ElevatedButton(
-              onPressed: () {},
-              child: const Text('+'),
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) => const CreateReviewScreen(),
+                  ),
+                );
+              },
+              child: const Text('Add Review'),
             ),
-          )
+          ),
         ],
       ),
     );
-  }
-  void _onPop() {
-    Get.find<MainBottomNavController>().backToHome();
   }
 }
