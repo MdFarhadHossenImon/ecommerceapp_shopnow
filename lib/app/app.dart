@@ -45,7 +45,6 @@ class CraftyBay extends StatelessWidget {
           widget = ProductDetailsScreen(productId: productId);
         }
 
-
         return MaterialPageRoute(
           builder: (ctx) {
             return widget;

@@ -2,8 +2,8 @@
 import 'package:flutter/material.dart';
 import 'package:shopnow/app/app.colors.dart';
 import 'package:shopnow/app/assets_path.dart';
+import 'package:shopnow/features/common/ui/widgets/product_quantity_inc_dec_button.dart';
 
-import 'package:shopnow/features/product/ui/widgets/product_quantity_inc_dec_button.dart';
 
 class CartProductItemWidget extends StatelessWidget {
   const CartProductItemWidget({super.key});

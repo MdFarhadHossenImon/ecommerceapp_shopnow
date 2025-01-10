@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:shopnow/app/app.colors.dart';
+import 'package:shopnow/features/common/ui/widgets/product_quantity_inc_dec_button.dart';
 import 'package:shopnow/features/product/ui/screens/reviews_screen.dart';
 import 'package:shopnow/features/product/ui/widgets/color_picker_widget.dart';
 import 'package:shopnow/features/product/ui/widgets/product_image_carousel_slider.dart';
-import 'package:shopnow/features/product/ui/widgets/product_quantity_inc_dec_button.dart';
 import 'package:shopnow/features/product/ui/widgets/size_picker_widget.dart';
 
 class ProductDetailsScreen extends StatefulWidget {
