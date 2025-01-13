@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:shopnow/features/product/ui/screens/create_review_screen.dart';
 import 'package:shopnow/app/app.colors.dart';
-
+import 'create_review_screen.dart';
 class ReviewsScreen extends StatefulWidget {
   const ReviewsScreen({super.key});
 
@@ -66,13 +65,13 @@ class _ReviewsScreenState extends State<ReviewsScreen> {
               ),
             ),
           ),
-          _buildPriceAndCheckoutSection(textTheme),
+          _buildTotalReviewCheckSection(textTheme),
         ],
       ),
     );
   }
 
-  Widget _buildPriceAndCheckoutSection(TextTheme textTheme) {
+  Widget _buildTotalReviewCheckSection(TextTheme textTheme) {
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(color: AppColors.themeColor.withOpacity(0.15)),

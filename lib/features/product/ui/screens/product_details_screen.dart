@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:shopnow/app/app.colors.dart';
 import 'package:shopnow/features/common/ui/widgets/product_quantity_inc_dec_button.dart';
-import 'package:shopnow/features/product/ui/screens/reviews_screen.dart';
 import 'package:shopnow/features/product/ui/widgets/color_picker_widget.dart';
 import 'package:shopnow/features/product/ui/widgets/product_image_carousel_slider.dart';
 import 'package:shopnow/features/product/ui/widgets/size_picker_widget.dart';
+import 'package:shopnow/lib/features/product/ui/screens/reviews_screen.dart';
 
 class ProductDetailsScreen extends StatefulWidget {
   const ProductDetailsScreen({super.key, required this.productId});
@@ -57,7 +57,7 @@ class _ProductDetailsScreenState extends State<ProductDetailsScreen> {
                                             color: Colors.amber,
                                             size: 18,
                                           ),
-                                          const SizedBox(width: 4),
+                                          SizedBox(width: 4),
                                           Text(
                                             '4.5',
                                             style: TextStyle(
