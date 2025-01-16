@@ -12,6 +12,7 @@ import 'package:shopnow/features/common/ui/screens/main_bottom_nav_screen.dart';
 import 'package:shopnow/features/common/ui/widgets/centered_circular_progress_indicator.dart';
 import 'package:shopnow/features/common/ui/widgets/snack_bar_message.dart';
 
+
 class OtpVerificationScreen extends StatefulWidget {
   const OtpVerificationScreen({super.key, required this.email});
 

@@ -2,7 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:shopnow/features/cart/ui/screens/cart_list_screen.dart';
 import 'package:shopnow/features/category/ui/screens/category_list_screen.dart';
+import 'package:shopnow/features/common/ui/controllers/category_list_controller.dart';
 import 'package:shopnow/features/common/ui/controllers/main_bottom_nav_controller.dart';
+import 'package:shopnow/features/home/ui/controllers/home_banner_list_controller.dart';
 import 'package:shopnow/features/home/ui/screens/home_screen.dart';
 import 'package:shopnow/features/wishlist/ui/screens/wish_list_screen.dart';
 
@@ -16,12 +18,22 @@ class MainBottomNavScreen extends StatefulWidget {
 }
 
 class _MainBottomNavScreenState extends State<MainBottomNavScreen> {
+  final HomeBannerListController _homeBannerListController =
+  Get.find<HomeBannerListController>();
+
   final List<Widget> _screens = const [
     HomeScreen(),
     CategoryListScreen(),
     CartListScreen(),
     WishListScreen(),
   ];
+
+  @override
+  void initState() {
+    super.initState();
+    _homeBannerListController.getHomeBannerList();
+    Get.find<CategoryListController>().getCategoryList();
+  }
 
   @override
   Widget build(BuildContext context) {

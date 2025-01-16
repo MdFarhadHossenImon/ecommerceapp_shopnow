@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'package:shopnow/features/auth/ui/widgets/app_logo_widget.dart';
 

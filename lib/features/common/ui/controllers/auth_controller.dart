@@ -1,8 +1,7 @@
-
 import 'dart:convert';
-
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shopnow/features/auth/data/models/profile_model.dart';
+
 class AuthController {
   final String _accessTokenKey = 'access-token';
   final String _profileDataKey = 'access-token';

@@ -1,11 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:shopnow/app/app.colors.dart';
+import 'package:shopnow/features/common/data/models/category_model.dart';
 import 'package:shopnow/features/product/ui/screens/product_list_screen.dart';
 
 class CategoryItemWidget extends StatelessWidget {
   const CategoryItemWidget({
     super.key,
+    required this.categoryModel,
   });
+
+  final CategoryModel categoryModel;
 
   @override
   Widget build(BuildContext context) {
@@ -21,16 +25,17 @@ class CategoryItemWidget extends StatelessWidget {
             decoration: BoxDecoration(
                 color: AppColors.themeColor.withOpacity(0.12),
                 borderRadius: BorderRadius.circular(8)),
-            child: const Icon(
-              Icons.computer,
-              color: AppColors.themeColor,
-              size: 40,
+            child: Image.network(
+              categoryModel.categoryImg ?? '',
+              width: 40,
+              height: 40,
+              fit: BoxFit.scaleDown,
             ),
           ),
           const SizedBox(height: 4),
-          const Text(
-            'Computer',
-            style: TextStyle(
+          Text(
+            categoryModel.categoryName ?? '',
+            style: const TextStyle(
                 fontSize: 16,
                 color: AppColors.themeColor,
                 fontWeight: FontWeight.w500),

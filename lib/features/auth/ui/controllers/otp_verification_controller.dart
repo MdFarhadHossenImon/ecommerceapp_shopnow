@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:get/get.dart';
 import 'package:shopnow/app/urls.dart';
 import 'package:shopnow/features/auth/ui/controllers/read_profile_controller.dart';
