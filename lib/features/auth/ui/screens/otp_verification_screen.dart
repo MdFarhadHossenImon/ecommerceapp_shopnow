@@ -31,7 +31,7 @@ class _OtpVerificationScreenState extends State<OtpVerificationScreen> {
                 Text('Enter OTP Code',
                     style: Theme.of(context).textTheme.titleLarge),
                 Text(
-                  'A 4 Digit OTP Code has been sent to your email',
+                  'A 6 Digit OTP Code has been sent to your email',
                   style: Theme.of(context)
                       .textTheme
                       .bodyLarge

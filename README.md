@@ -11,6 +11,10 @@
 ![Material](https://img.shields.io/badge/UI-Material%203-757575?logo=materialdesign&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-FFC107)
 
+### 🚀 [Open the live demo](https://mdfarhadhossenimon.netlify.app/shopnow/)
+
+Enter any email to see the code screen.
+
 </div>
 
 ---
@@ -23,7 +27,7 @@
 
 | Screen | Highlights |
 |---|---|
-| 🚀 **Splash** | Layout scaffold, ready for the logo |
+| 🚀 **Splash** | Logo and loading spinner, then opens the email screen |
 | 📧 **Email Verification** | "Welcome Back" heading, email field checked with `email_validator`, **Next** button |
 | 🔢 **OTP Verification** | `pin_code_fields` boxed code input, "This code will expire in 120s" note, **Resend Code** |
 
@@ -81,15 +85,13 @@ flutter pub get
 flutter run
 ```
 
-**Requirements:** Flutter 3.24.3 (Dart `^3.5.3`).
-
-> 🚧 **Work in progress:** the route table in `lib/app/app.dart` is not finished yet, so complete it before running the app.
+**Requirements:** Flutter 3.24.3 or newer (Dart `^3.5.3`).
 
 ## 🗺️ Roadmap
 
 - [x] Theme and branding
 - [x] Email and OTP screens
-- [ ] Finish the route table in `app.dart`
+- [x] Route table in `app.dart`
 - [ ] Connect authentication to a backend API
 - [ ] Complete profile screen
 - [ ] Home, categories and product details
